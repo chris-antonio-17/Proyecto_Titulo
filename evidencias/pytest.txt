@@ -1,0 +1,40 @@
+........................................................................ [ 54%]
+.............................................................            [100%]
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.14.10-final-0 _______________
+
+Name                               Stmts   Miss Branch BrPart  Cover   Missing
+------------------------------------------------------------------------------
+app\__init__.py                       75      0      6      0   100%
+app\config.py                         73      0     20      2    98%   100->104, 111->exit
+app\datos\actualizaciones.py          24      7      0      0    71%   39, 52-53, 56, 59-60, 63
+app\datos\conexion.py                 27      5      6      0    85%   36, 40-44
+app\datos\demo.py                     60      0     12      0   100%
+app\datos\historico.py                68      9     10      0    88%   67, 70-74, 77-79
+app\datos\seguridad.py               101      6     24      5    91%   80->exit, 93, 100-102, 111, 114->exit, 126
+app\dominio\acceso.py                 33      0      2      0   100%
+app\dominio\actualizaciones.py        34      0      2      0   100%
+app\dominio\conciliacion.py            9      0      0      0   100%
+app\dominio\estados.py                43      1     12      1    96%   74
+app\dominio\filtros.py                36      0      4      0   100%
+app\servicios\acceso.py               31      0      2      0   100%
+app\servicios\actualizaciones.py      28      0      6      0   100%
+app\servicios\conciliacion.py         28      0      2      0   100%
+app\servicios\documentos.py           63      0      8      0   100%
+app\servicios\exportacion.py          24      0      2      0   100%
+app\servicios\graficos.py             51      0      4      0   100%
+app\servicios\indicadores.py          22      0      0      0   100%
+app\web\administracion.py             27      0      4      0   100%
+app\web\autenticacion.py              92     20     22      3    76%   67-68, 91, 104-109, 114-127, 133->135
+app\web\errores.py                    13      0      4      0   100%
+app\web\filtros_plantilla.py          36      1     14      1    96%   18
+app\web\pantallas.py                  72      0     10      0   100%
+app\web\proteccion.py                 26      0      8      0   100%
+------------------------------------------------------------------------------
+TOTAL                               1096     49    184     12    95%
+
+4 empty files skipped.
+Coverage HTML written to dir <carpeta del dashboard>\evidencias\cobertura_html
+Coverage JSON written to file <carpeta del dashboard>\evidencias\cobertura.json
+Required test coverage of 85.0% reached. Total coverage: 94.92%
+133 passed in 80.14s (0:01:20)

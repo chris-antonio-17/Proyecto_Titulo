@@ -1,0 +1,26 @@
+{
+  "documentos": 70000,
+  "resultados": {
+    "Resumen sin filtros": {
+      "limite_s": 3.0,
+      "p95_s": 0.995,
+      "maximo_s": 1.023,
+      "promedio_s": 0.899,
+      "mediciones": 20
+    },
+    "Aplicar un filtro (estado de firma)": {
+      "limite_s": 2.0,
+      "p95_s": 0.827,
+      "maximo_s": 0.866,
+      "promedio_s": 0.671,
+      "mediciones": 20
+    },
+    "Buscar un documento por código": {
+      "limite_s": 2.0,
+      "p95_s": 0.41,
+      "maximo_s": 0.457,
+      "promedio_s": 0.343,
+      "mediciones": 20
+    }
+  }
+}
