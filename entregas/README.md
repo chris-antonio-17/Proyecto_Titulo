@@ -1,12 +1,14 @@
 # Entregas
 
-Informes del proyecto en PDF, exportados desde Word con la tipografía de la plantilla institucional:
-
-| Entrega | Archivo |
+| Documento | Archivo |
 |---|---|
-| Evaluación de Avance 1 (EA1) — Documento de proyecto | `EA1_Documento_de_Proyecto.pdf` |
-| Evaluación de Avance 2 (EA2) — Informe de avance | `EA2_Informe_de_Avance.pdf` |
-| Evaluación Final (EA3) — Informe final del proyecto | `EA3_Informe_Final.pdf` |
+| Informe final del proyecto (82 páginas) | [Informe_Final_del_Proyecto.pdf](Informe_Final_del_Proyecto.pdf) |
+| Manual de usuario | [../manuales/Manual_de_Usuario.pdf](../manuales/Manual_de_Usuario.pdf) |
+| Informe ejecutivo (2 páginas) | [../manuales/Informe_Ejecutivo.pdf](../manuales/Informe_Ejecutivo.pdf) |
 
-El informe final reúne el EA1 y el EA2 con una sola introducción e índice, y agrega la implementación completa,
-el plan de pruebas, la documentación técnica, el manual de usuario, el informe ejecutivo y la gestión del proceso.
+El informe final reúne el documento de proyecto y el informe de avance con una sola introducción e índice, y
+agrega la implementación completa, el plan de pruebas con la sesión de prueba con usuario, la documentación
+técnica, el manual de usuario, el informe ejecutivo (Anexo A) y la gestión del proceso.
+
+En esta copia pública se ocultó el nombre del docente evaluador, que figura en la versión entregada en la
+plataforma de la asignatura.

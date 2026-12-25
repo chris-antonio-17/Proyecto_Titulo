@@ -7,6 +7,9 @@ Informática (Taller de Integración Profesional, IF406IINF — Instituto Profes
 > **Este repositorio contiene la documentación del proyecto, no el código fuente.** Ver
 > [Confidencialidad del código](#confidencialidad-del-código).
 
+**Documentos para revisar:** [Informe final del proyecto](entregas/Informe_Final_del_Proyecto.pdf) ·
+[Manual de usuario](manuales/Manual_de_Usuario.pdf) · [Informe ejecutivo](manuales/Informe_Ejecutivo.pdf)
+
 ## El problema y la solución
 
 Los contratos de rematrícula se generan en **U+** (sistema académico) y se firman en **DEC5** (plataforma de firma
@@ -117,7 +120,7 @@ un repositorio Git privado; este repositorio incluye todo lo demás:
 | [diagramas/](diagramas/) | Diagramas C4 (contexto, contenedores, componentes), despliegue y MER |
 | [evidencias/](evidencias/) | Resultado de las pruebas, cobertura, rendimiento, análisis estático, auditoría y capturas |
 | [manuales/](manuales/) | Manual de usuario e informe ejecutivo |
-| [entregas/](entregas/) | Informes del proyecto (EA1, EA2 e informe final) |
+| [entregas/](entregas/) | Informe final del proyecto, que reúne el documento de proyecto y el informe de avance |
 
 La evolución del código es trazable en [docs/historial-desarrollo.md](docs/historial-desarrollo.md): los 65
 commits del repositorio privado, con sus fechas y mensajes originales.
@@ -128,9 +131,10 @@ El software está terminado. Quedan pendientes, por depender de otras áreas:
 
 - **Soporte TI:** registrar la aplicación en Microsoft Entra ID (ingreso con Microsoft 365) y entregar el
   servidor, el dominio y el certificado para publicarla.
-- **Área VRET:** realizar la prueba de aceptación con sus usuarios (protocolo listo en el informe final).
+- **Área VRET:** realizar la prueba de aceptación con sus usuarios. La sesión de prueba ya se aplicó con el
+  administrador técnico (5 de 6 tareas sin ayuda, SUS 90); el protocolo está en el Anexo B del informe final.
 
 ## Datos
 
-Ninguna imagen ni archivo de este repositorio contiene datos personales: las capturas se tomaron con datos
+Las imágenes y evidencias de este repositorio no contienen datos personales de estudiantes: las capturas se tomaron con datos
 ficticios y las cifras reales son conteos agregados.
