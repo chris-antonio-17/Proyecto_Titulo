@@ -90,7 +90,8 @@ claro si falta un dato.
 .\verificar.ps1     # análisis estático, todas las pruebas, auditoría de dependencias y evidencias
 ```
 
-Resultado de la verificación final (21-12-2026), con sus evidencias en [evidencias/](evidencias/):
+Resultado de la verificación final (21-12-2026, repetida el 25-12-2026 con el mismo resultado), con sus evidencias
+en [evidencias/](evidencias/):
 
 | Verificación | Resultado |
 |---|---|
