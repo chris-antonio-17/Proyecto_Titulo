@@ -146,4 +146,5 @@ ingreso, las exportaciones de la tarea T4 y el cierre de sesión.
 Observación: el enlace de vista previa de DEC5 tiene un vencimiento definido por el proveedor. Mejora propuesta:
 filtros por fecha, mes y resultado en la pantalla Actualizaciones. Como el participante conoce el sistema, la
 sesión no reemplaza la **prueba de aceptación con el área VRET**, que sigue pendiente. El protocolo, las tareas,
-la encuesta y el acta están en el Anexo B del informe final.
+la encuesta y el acta están en el Anexo B del informe final, y la hoja completada en la sesión, en
+[evidencias/sesion_prueba_usuario.pdf](../evidencias/sesion_prueba_usuario.pdf).

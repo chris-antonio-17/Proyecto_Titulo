@@ -8,7 +8,8 @@ Informática (Taller de Integración Profesional, IF406IINF — Instituto Profes
 > [Confidencialidad del código](#confidencialidad-del-código).
 
 **Documentos para revisar:** [Informe final del proyecto](entregas/Informe_Final_del_Proyecto.pdf) ·
-[Manual de usuario](manuales/Manual_de_Usuario.pdf) · [Informe ejecutivo](manuales/Informe_Ejecutivo.pdf)
+[Manual de usuario](manuales/Manual_de_Usuario.pdf) · [Informe ejecutivo](manuales/Informe_Ejecutivo.pdf) ·
+[Sesión de prueba con usuario](evidencias/sesion_prueba_usuario.pdf)
 
 ## El problema y la solución
 
