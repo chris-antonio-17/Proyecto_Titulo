@@ -133,5 +133,17 @@ Protocolo (30 minutos por participante, al menos 2 usuarios del área VRET): sei
 Excel en ≤ 2 minutos, T5 conciliación, T6 cierre de sesión), encuesta SUS de 10 preguntas y acta. Metas: ≥ 80 %
 de tareas sin ayuda, T4 en ≤ 2 minutos y SUS ≥ 68.
 
-**Estado:** preparada; pendiente de la disponibilidad del área VRET. El protocolo y el acta completos están en el
-Anexo B del informe final.
+**Sesión realizada (25-12-2026, 16:55 a 17:18, datos reales):** como el área VRET no tuvo disponibilidad, la
+sesión se aplicó con el administrador técnico del sistema; el registro de accesos del propio sistema respalda el
+ingreso, las exportaciones de la tarea T4 y el cierre de sesión.
+
+| Métrica | Resultado | Meta |
+|---|---|---|
+| Tareas completadas sin ayuda | 5 de 6 (83 %); la T3 necesitó ayuda | ≥ 80 % |
+| Tarea crítica T4 (pendientes de una carrera exportados a Excel) | 0:46 | ≤ 2 minutos |
+| Puntaje SUS | 90 de 100 | ≥ 68 |
+
+Observación: el enlace de vista previa de DEC5 tiene un vencimiento definido por el proveedor. Mejora propuesta:
+filtros por fecha, mes y resultado en la pantalla Actualizaciones. Como el participante conoce el sistema, la
+sesión no reemplaza la **prueba de aceptación con el área VRET**, que sigue pendiente. El protocolo, las tareas,
+la encuesta y el acta están en el Anexo B del informe final.
